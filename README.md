@@ -1,16 +1,76 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Elyorbek 👨‍💻</h1>
 
-<!--
-**elyorbekroziboyev77-coder/elyorbekroziboyev77-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🔥 Cybersecurity Enthusiast | Future Penetration Tester  
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am focused on **cybersecurity, ethical hacking, and penetration testing**.  
+Currently building my skills through **hands-on labs, CTF challenges, and real practice**.
+
+⚡ I believe in learning by doing  
+⚡ Passionate about breaking systems to understand security  
+⚡ On a journey of discipline and self-mastery  
+
+---
+
+## 🧠 Skills
+
+- 🌐 Web Application Penetration Testing  
+- 🛡️ OWASP Top 10  
+- 🔍 Nmap (Network Scanning)  
+- 💣 Burp Suite (Manual Testing)  
+- 📂 Gobuster / Dirsearch  
+- 🗄️ SQL Injection (SQLMap)  
+- 🖥️ Linux & Windows Enumeration  
+- 🐍 Python / Bash Scripting  
+
+---
+
+## 🧪 Projects
+
+### 🔐 Web Pentesting Practice (In Progress)
+
+- Practicing vulnerabilities like:
+  - SQL Injection  
+  - XSS  
+  - Directory Bruteforce  
+- Using tools: Burp Suite, Nmap, Gobuster  
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Web Exploitation  
+- Privilege Escalation  
+- Network Attacks & Sniffing  
+- Bug Bounty Methodology  
+
+---
+
+## 🎯 Goals
+
+- Become a professional **Penetration Tester**  
+- Join **Bug Bounty Programs**  
+- Build real-world hacking skills  
+- Create my own security tools  
+
+---
+
+## ⚔️ Mindset
+
+> "Discipline beats motivation.  
+> Execution beats excuses."
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/elyorbekroziboyev77-coder  
+
+---
+
+⭐ Always learning. Always improving.
